@@ -441,10 +441,22 @@ body {
 /* Action Buttons */
 .action-buttons {
     display: flex;
-    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
     padding: 1rem 0;
     margin-top: auto;
-    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.action-buttons-left {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.action-buttons-right {
+    display: flex;
+    gap: 0.75rem;
+    margin-left: auto;
 }
 
 /* Navigation Panel */
@@ -517,7 +529,23 @@ body {
 /* Question Palette */
 .question-palette {
     padding: 1rem;
-    flex: 1;
+    flex: 0 1 auto;
+    max-height: calc(100vh - 350px);
+    overflow-y: auto;
+}
+
+/* Submit Section */
+.submit-section {
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    margin-top: auto;
+}
+
+.submit-section .btn-submit {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
 }
 
 .question-palette h4 {
