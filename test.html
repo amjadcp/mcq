@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCQ Test - In Progress</title>
+    <meta name="description" content="TCS Ion style MCQ test in progress">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Test Screen -->
+    <div id="test-screen" class="screen active">
+        <!-- Header with Timer -->
+        <header class="test-header">
+            <div class="header-left">
+                <h2>MCQ Practice Test</h2>
+            </div>
+            <div class="header-center">
+                <div class="marks-info">
+                    <span>Marks for correct answer: <strong>1.0</strong></span>
+                    <span class="separator">|</span>
+                    <span>Negative Marks: <strong>0.0</strong></span>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="timer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span id="timer-display">30:00</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="test-content">
+            <!-- Question Panel -->
+            <div class="question-panel">
+                <div class="question-container">
+                    <div class="question-header">
+                        <span id="question-number">Question No:1</span>
+                    </div>
+                    <div class="question-body">
+                        <p id="question-text">Question text will appear here...</p>
+
+                        <div id="options-container" class="options">
+                            <!-- Options will be dynamically inserted -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button id="mark-review-btn" class="btn-secondary">
+                        <span>Mark for Review</span>
+                    </button>
+                    <button id="clear-response-btn" class="btn-secondary">
+                        <span>Clear Response</span>
+                    </button>
+                    <button id="save-next-btn" class="btn-primary">
+                        <span>Save & Next</span>
+                    </button>
+                    <button id="submit-test-btn" class="btn-submit">
+                        <span>Submit Test</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Navigation Panel -->
+            <div class="navigation-panel">
+                <!-- Legend -->
+                <div class="legend">
+                    <div class="legend-item">
+                        <span class="legend-icon answered"></span>
+                        <span>Answered</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon not-answered"></span>
+                        <span>Not Answered</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon not-visited"></span>
+                        <span>Not Visited</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon marked-review"></span>
+                        <span>Marked for Review</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon answered-marked"></span>
+                        <span>Answered & Marked for Review</span>
+                    </div>
+                </div>
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <span>Section1</span>
+                </div>
+
+                <!-- Question Palette -->
+                <div class="question-palette">
+                    <h4>Choose a Question</h4>
+                    <div id="question-buttons" class="question-grid">
+                        <!-- Question buttons will be dynamically inserted -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab Switch Warning Modal -->
+    <div id="warning-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon warning">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                    </path>
+                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+            </div>
+            <h2>Test Terminated!</h2>
+            <p>You switched to another tab or window. The test has been automatically submitted.</p>
+        </div>
+    </div>
+
+    <script src="test.js"></script>
+</body>
+
+</html>
